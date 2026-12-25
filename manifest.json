@@ -1,0 +1,11 @@
+{
+  "name": "BEM CHALLENGE",
+  "short_name": "BEM Challenge",
+  "description": "منصة ألعاب تعليمية لمراجعة دروس السنة الرابعة متوسط في الجزائر لشهادة التعليم المتوسط.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#070b1e",
+  "theme_color": "#7c5cfc"
+}
